@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <title>Home | Meu Site</title>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/navbar') %>
+
+  <main>
+    <h1>Bem-vindo ao Meu Site 👋</h1>
+    <p>Este é um site criado com <strong>Node.js</strong>, <strong>Express</strong> e <strong>EJS</strong>.</p>
+    <p>Use os links acima para navegar entre as páginas.</p>
+    <div class="cards">
+      <a href="/sobre" class="card">👤 Saiba mais sobre mim</a>
+      <a href="/projetos" class="card">💼 Veja meus projetos</a>
+      <a href="/contato" class="card">✉️ Entre em contato</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Meu Site Express</p>
+  </footer>
+</body>
+</html>

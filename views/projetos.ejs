@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <title>Projetos | Meu Site</title>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/navbar') %>
+
+  <main>
+    <h1>Meus Projetos 💼</h1>
+
+    <div class="cards">
+      <div class="card">
+        <h3>🎯 Adivinhe o Número</h3>
+        <p>Jogo onde o servidor sorteia um número e o usuário tenta adivinhar com dicas de alto/baixo.</p>
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">EJS</span>
+      </div>
+
+      <div class="card">
+        <h3>🌐 Meu Site Express</h3>
+        <p>Site multi-páginas com navegação por rotas GET, renderizadas com EJS no servidor.</p>
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">EJS</span>
+      </div>
+
+      <div class="card">
+        <h3>📋 Em breve...</h3>
+        <p>Novos projetos chegando em breve. Fique ligado!</p>
+      </div>
+    </div>
+
+    <a href="/contato" class="btn">Entre em contato →</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Meu Site Express</p>
+  </footer>
+</body>
+</html>
